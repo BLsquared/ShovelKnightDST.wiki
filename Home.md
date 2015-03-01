@@ -29,3 +29,5 @@ Fixed private crafting.
 Special thanks to Yacht Club Games for creating the original "Shovel Knight" character this is based upon, as well as to Ryuushu on the forums for help! 
 
 GitHub Page: https://github.com/BLsquared/ShovelKnightDST
+ALSO
+This Wiki is very WIP
