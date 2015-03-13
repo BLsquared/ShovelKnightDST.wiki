@@ -1,4 +1,3 @@
-Troupple Pond:
 Prefab: sktiletroupplepond
 Spawn: 1 Troupple Pond is created on the map
 
